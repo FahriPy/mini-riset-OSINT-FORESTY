@@ -1,6 +1,6 @@
 # Mini Riset OSINT - FORESTY 2026
 
-Repo ini berfungsi sebagai komponen pelengkap penugasan Mini Riset Open Recruitment Study Group FORESTY 2026
+Repo ini berfungsi sebagai PoC Mini Riset Open Recruitment Study Group FORESTY 2026
 
 Skrip ini berisikan simulasi pengecekan kebocoran metadata serta kebocoran history git pada file dummy itu sendiri, lalu memberikan skor risiko dan memetakan siapa saja entitas yang muncul di beberapa file sekaligus
 
